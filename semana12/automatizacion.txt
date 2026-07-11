@@ -1,0 +1,16 @@
+​Evento: Se registra la entrada de un nuevo lote de 
+inventario en el sistema de gestión del almacén (ERP).
+​
+Mensaje:
+​📦 Ingreso de Inventario
+Se ha registrado la recepción del lote #L-9942.
+Producto: Pantallas LED 24"
+Cantidad: 150 unidades
+El stock ha sido actualizado en el sistema.
+
+​Información que no debe enviarse: Nombres o firmas 
+de los transportistas, datos de facturación o costos 
+de compra unitarios (para proteger el margen 
+comercial), números de identificación del personal 
+del muelle de carga, o placas de los vehículos de 
+reparto.

@@ -1,0 +1,13 @@
+​Paso 1: El sistema asigna un código único a la petición.
+
+​Paso 2: El sistema envía alertas automáticas a los 
+usuarios interesados.
+
+​Paso 3: La base de datos valida la autenticidad 
+de cada firma.
+
+​Paso 4: El sistema bloquea las votaciones al 
+cumplir el tiempo límite.
+
+​Paso 5: El sistema radica el documento final en el 
+correo de la entidad pública

@@ -1,0 +1,38 @@
+1. Entidad: Causa
+​Esta entidad funciona como el núcleo o el 
+propósito principal del sistema. Sirve para 
+registrar y almacenar la información de los 
+diferentes proyectos, iniciativas o problemas 
+sociales que necesitan ayuda.
+
+​id: El identificador único de la causa (su "cédula").
+​titulo: El nombre de la iniciativa 
+(ej. "Reforestación del bosque local").
+
+​descripcion: El detalle de qué se trata y qué se 
+busca lograr.
+
+​fecha: El momento en que se creó o publicó la causa.
+
+
+​2. Entidad: Apoyo
+​Esta entidad sirve para registrar la interacción y 
+el respaldo de la comunidad hacia las causas. 
+Cada vez que alguien decide colaborar, firmar, 
+o donar a una iniciativa, ese evento se guarda aquí.
+
+​id: El identificador único de ese registro de 
+apoyo en específico.
+
+​causa_id: La pieza clave (llave foránea) que conecta 
+este apoyo con la causa específica a la que está ayudando.
+
+​nombre: El nombre de la persona que brinda el apoyo 
+(o "Anónimo" si el sistema lo permite).
+
+​fecha: El momento exacto en el que se realizó el apoyo.
+
+​¿Cómo se relacionan?
+​Una Causa puede recibir muchos Apoyos a lo largo del 
+tiempo, pero un Apoyo en específico pertenece 
+a una sola Causa (gracias al campo causa_id).
